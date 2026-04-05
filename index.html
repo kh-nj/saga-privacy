@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saga - Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      color: #2c2c2c;
+      background: #faf8f5;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: #c47a3a; }
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #e8e4df;
+      font-size: 13px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Saga - your food, your story &middot; Effective April 2025</p>
+
+    <h2>What Saga does</h2>
+    <p>Saga is a food awareness app. You take photos of your meals, and we estimate calories and macronutrients to show you weekly patterns. That's it.</p>
+
+    <h2>Data stored on your device</h2>
+    <p>All meal data (food names, nutrition estimates, photos, timestamps) is stored locally on your device using Apple's SwiftData framework. We do not have access to this data and it never leaves your device except as described below.</p>
+
+    <h2>Photo analysis</h2>
+    <p>When you photograph a meal, the image is sent to our server (a Supabase Edge Function) which forwards it to Google's Gemini API for nutrition estimation. The image is processed in memory and is not stored on our servers. Google's use of this data is governed by their <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms of Service</a>.</p>
+
+    <h2>Anonymous analytics</h2>
+    <p>We use <a href="https://telemetrydeck.com">TelemetryDeck</a> to collect anonymous usage signals (e.g. which screens are viewed, how many meals are logged). TelemetryDeck does not collect personal identifiers, IP addresses, or device IDs. No analytics data can be traced back to you individually.</p>
+
+    <h2>Authentication</h2>
+    <p>Saga creates an anonymous session via Supabase Auth to authenticate requests to the analysis service. No email, name, or personal information is collected during this process.</p>
+
+    <h2>Subscriptions</h2>
+    <p>Saga Pro subscriptions are handled entirely by Apple through the App Store. We do not collect or store any payment information.</p>
+
+    <h2>What we do not collect</h2>
+    <ul>
+      <li>Your name, email, or contact information</li>
+      <li>Your location</li>
+      <li>Your health data</li>
+      <li>Advertising identifiers</li>
+      <li>Data from other apps on your device</li>
+    </ul>
+
+    <h2>Data export and deletion</h2>
+    <p>You can export your meal log as a CSV file from the You tab. To delete all data, simply delete the app from your device. Since all meal data is stored locally, deletion is immediate and complete.</p>
+
+    <h2>Children's privacy</h2>
+    <p>Saga is not directed at children under 13. We do not knowingly collect information from children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we update this policy, we will revise the effective date above. Continued use of Saga after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Reach us at <a href="mailto:saga.food.app@gmail.com">saga.food.app@gmail.com</a>.</p>
+
+    <div class="footer">
+      &copy; 2025 Saga. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
